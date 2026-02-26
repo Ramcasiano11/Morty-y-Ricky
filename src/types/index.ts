@@ -1,0 +1,1 @@
+export type { Morty } from './mortys';
